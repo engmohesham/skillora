@@ -1,0 +1,1633 @@
+{
+  "Meta": {
+    "title": "Skillora Academy — Learn programming the right way, from basics to pro",
+    "description": "Hands-on programming courses taught in Egyptian Arabic: C++ fundamentals, Data Structures, Algorithms and web development. Real projects, a mentor who follows up, and a verifiable certificate.",
+    "keywords": "programming courses,learn to code,C++,Data Structures,Algorithms,web development,online courses,Skillora",
+    "skip": "Skip to content"
+  },
+  "Nav": {
+    "courses": "Courses",
+    "tracks": "Tracks",
+    "why": "Why Skillora",
+    "blog": "Blog",
+    "contact": "Contact",
+    "login": "Log in",
+    "start": "Start free",
+    "myDashboard": "My dashboard",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "main": "Main navigation",
+    "mobile": "Mobile navigation",
+    "certificates": "My certificates",
+    "settings": "Settings",
+    "logout": "Log out",
+    "language": "عربي",
+    "languageLabel": "التحويل للعربي",
+    "pages": "Pages",
+    "instructors": "Instructors",
+    "pricing": "Pricing",
+    "groups": {
+      "company": "Academy",
+      "support": "Support",
+      "account": "Account & utility"
+    },
+    "items": {
+      "about": "About us",
+      "instructors": "Instructors",
+      "teach": "Teach with us",
+      "pricing": "Plans & pricing",
+      "testimonials": "Testimonials",
+      "blog": "Blog",
+      "contact": "Contact us",
+      "faq": "FAQ",
+      "verify": "Verify a certificate",
+      "refund": "Refund policy",
+      "privacy": "Privacy policy",
+      "terms": "Terms & conditions",
+      "elements": "UI elements",
+      "dashboard": "Student dashboard",
+      "orders": "My orders",
+      "login": "Log in",
+      "register": "Sign up",
+      "forgot": "Forgot password",
+      "comingSoon": "Coming soon",
+      "maintenance": "Maintenance",
+      "notFound": "404 page"
+    },
+    "promoTag": "Limited offer",
+    "promoTitle": "20% off any course",
+    "promoText": "Use the code SAVE20",
+    "promoCta": "Browse courses"
+  },
+  "Footer": {
+    "tagline": "Learn programming in Egyptian Arabic, by building things, with a mentor who sticks with you until you reach your goal.",
+    "instagram": "Skillora on Instagram",
+    "email": "Email",
+    "rights": "All rights reserved.",
+    "coursesTitle": "Courses",
+    "cpp": "C++ Programming Fundamentals",
+    "allCourses": "All courses",
+    "academy": "Academy",
+    "about": "About us",
+    "instructors": "Instructors",
+    "blog": "Blog",
+    "verify": "Verify a certificate",
+    "help": "Help",
+    "faq": "FAQ",
+    "contact": "Contact us",
+    "refund": "Refund policy",
+    "terms": "Terms & conditions",
+    "privacy": "Privacy policy"
+  },
+  "Home": {
+    "heroTrust": [
+      "First lesson free",
+      "Taught in Egyptian Arabic",
+      "Verifiable certificate"
+    ],
+    "heroEyebrow": "November cohort now open · limited seats",
+    "heroTitle1": "Step into programming",
+    "heroTitle2": "the right way",
+    "heroText": "Hands-on programming courses in Egyptian Arabic, from your first line of code to Data Structures and Algorithms. Real projects, a mentor who reviews your code, and a certificate that proves your level.",
+    "heroCta": "Start your first course free",
+    "pathfinder": "Find your path in a minute",
+    "week": [
+      "S",
+      "S",
+      "M",
+      "T",
+      "W",
+      "T",
+      "F"
+    ],
+    "solved": "Problem solved!",
+    "points": "+20 points",
+    "hoursWeek": "Your learning hours this week",
+    "streakDays": "14 days",
+    "streakText": "in a row without a break",
+    "nearCert": "Almost certified",
+    "show": {
+      "watch": "Watch",
+      "code": "Write code",
+      "test": "Get graded",
+      "grow": "Level up",
+      "label": "Learning steps"
+    },
+    "playing": "Playing",
+    "chooseTrack": "Choose your track",
+    "youLearn": "What you'll learn",
+    "startTrack": "Start this track free",
+    "stepName": "Name",
+    "stepEmail": "Email",
+    "stepCreate": "Create account",
+    "stepChips": [
+      [
+        "Beginner",
+        true
+      ],
+      [
+        "Intermediate",
+        false
+      ],
+      [
+        "Job",
+        true
+      ],
+      [
+        "College",
+        false
+      ],
+      [
+        "Freelance",
+        false
+      ],
+      [
+        "5 hrs a week",
+        true
+      ]
+    ],
+    "unitProgress": "Your unit progress",
+    "tickerLabel": "Technologies we teach",
+    "app": {
+      "lessons": [
+        "Intro: how a program runs",
+        "Variables and data types",
+        "Conditions: if and switch",
+        "Loops",
+        "Functions"
+      ],
+      "lessonMeta": "Unit 1 · Lesson 3 of 12",
+      "unitContent": "Unit content",
+      "quizCount": "Question 2 of 5",
+      "quizQ": "Which line repeats the code exactly n times?",
+      "quizOk": "Nice! The loop starts at 0 and stops before n.",
+      "certLabel": "Certificate of completion",
+      "certName": "Yasmine Hassan",
+      "certCourse": "C++ Programming Fundamentals",
+      "certVerified": "Verified certificate",
+      "perks": [
+        [
+          "Any device",
+          "Laptop · phone · tablet"
+        ],
+        [
+          "Instant sync",
+          "Resume from the same second"
+        ],
+        [
+          "No app needed",
+          "Right in your browser"
+        ]
+      ],
+      "eyebrow": "Student experience",
+      "title": "Learn on any device, same quality",
+      "text": "The player, exercises and certificate work on laptop and phone, with nothing to install.",
+      "device": "Device",
+      "laptop": "Laptop",
+      "phone": "Phone",
+      "parts": "Part of the student experience",
+      "sync": "Instant sync",
+      "hd": "Up to 1080p",
+      "ofCourse": "68% of the course"
+    },
+    "tracksEyebrow": "Learning tracks",
+    "tracksTitle": "No single course fits everyone. Your track fits you.",
+    "tracksText": "Tell us where you are now and we'll map the road: courses in order, projects, and the expected time. You can switch tracks any time.",
+    "featuresEyebrow": "Why Skillora",
+    "featuresTitle": "From your first lesson to your first job",
+    "featuresText": "Not just videos. A complete system that brings lessons, exercises, mentors and community together in one place.",
+    "coursesEyebrow": "Courses",
+    "coursesTitle": "Start with the course that fits you",
+    "coursesText": "Every course has exercises, projects, and a mentor who answers your questions.",
+    "allCourses": "All courses",
+    "stepsEyebrow": "Just 3 steps",
+    "stepsTitle": "From sign-up to your first line of code in 5 minutes",
+    "trustEyebrow": "Our guarantees",
+    "trustTitle": "Your money and time are safe",
+    "trustText": "Everything is built so you can learn with peace of mind: a certificate that counts, content that keeps up with the market, and money well spent.",
+    "reviewsEyebrow": "Student reviews",
+    "reviewsTitle": "What they said about it",
+    "outOf5": "{n} out of 5",
+    "faqEyebrow": "FAQ",
+    "faqTitle": "Before you start",
+    "faqMore": "Another question?",
+    "faqContact": "Talk to us",
+    "ctaEyebrow": "The first lesson of every course is free",
+    "ctaTitle": "Your path into programming starts here",
+    "ctaText": "No credit card, no commitment. Create your account, answer 3 questions, and start your first lesson today.",
+    "ctaStart": "Start free",
+    "ctaAdvisor": "Talk to an advisor",
+    "ctaOnline": "Fully online",
+    "ctaPay": "Card · wallet · Fawry",
+    "ctaMobile": "Works on mobile",
+    "ldDescription": "{title} — {lessons} lessons, {hours} hours, {level} level."
+  },
+  "Common": {
+    "level": {
+      "مبتدئ": "Beginner",
+      "متوسط": "Intermediate",
+      "متقدم": "Advanced"
+    },
+    "egp": "EGP",
+    "off": "{n}% off",
+    "lessons": "lessons",
+    "hours": "hours",
+    "students": "students",
+    "free": "Free",
+    "home": "Home",
+    "loading": "Loading…",
+    "newCourse": "New"
+  },
+  "CoursePage": {
+    "related": "Courses you might like",
+    "tryFirst": "Try the first lesson",
+    "ctaText": "Try the free preview, and if the course isn't right for you, get a full refund within 7 days.",
+    "ctaTitle": "Ready? Your first lesson is on us.",
+    "startCourse": "Start the course",
+    "faqTitle": "Questions about the course",
+    "beforeEnroll": "Before you enroll",
+    "enrolledStudent": "Enrolled student",
+    "noComment": "Rated the course without a comment.",
+    "reviewsEmptyText": "No fake reviews. Every review comes from someone who actually bought the course.",
+    "reviewsEmpty": "Reviews from enrolled students will appear here",
+    "distribution": "Rating distribution",
+    "reviewsTitle": "Student reviews",
+    "fromStudents": "From the students themselves",
+    "moreBy": "More courses by this instructor",
+    "skills": "Skills",
+    "courseN": "courses",
+    "course1": "course",
+    "avgRating": "average rating",
+    "learnedWith": "students learned with them",
+    "fullProfile": "Full profile",
+    "certified": "Skillora certified instructor",
+    "instructor": "Instructor",
+    "learnWith": "You'll learn with",
+    "certText": "Once you submit the final project and it's reviewed, you get a certificate with a unique ID and a public verification link for LinkedIn.",
+    "yourName": "Your name here",
+    "certTitle": "A verifiable certificate",
+    "youGet": "At the end you'll get",
+    "forYou": "This course is for you if",
+    "reqTitle": "What you need before you start",
+    "reqCert": "Requirements & certificate",
+    "freePreview": "Free preview",
+    "curTitle": "Course content",
+    "curEyebrow": "The curriculum, step by step",
+    "statCert": "verified certificate",
+    "statUnits": "units with projects",
+    "statContent": "focused content",
+    "statVideo": "video lessons",
+    "learnText": "Every skill has an auto-graded exercise, plus a project at the end of each unit.",
+    "learnTitle": "What you'll learn",
+    "tabFaq": "Questions",
+    "tabReviews": "Reviews",
+    "tabInstructor": "Instructor",
+    "tabCurriculum": "Curriculum",
+    "tabOverview": "Overview",
+    "inc5": "Verifiable certificate",
+    "inc4": "On mobile and laptop",
+    "inc3": "Lifetime access and free updates",
+    "inc2": "A mentor replies within 24 hours",
+    "inc1": "Auto-graded exercises",
+    "refund7": "Full refund within 7 days",
+    "tryFree": "Try the first lesson free",
+    "enroll": "Enroll in the course",
+    "egp": "EGP",
+    "freeIntro": "Free intro video",
+    "subscribe": "Enroll in the course",
+    "students": "students",
+    "courses": "Courses",
+    "audience": {
+      "مبتدئ": [
+        "You're just starting and don't know where to begin",
+        "You tried on your own and got lost",
+        "You're a CS or engineering student"
+      ],
+      "متوسط": [
+        "You know the basics and want to go further",
+        "You're preparing for job interviews",
+        "You want a structured way of thinking"
+      ],
+      "متقدم": [
+        "You're working and want to master it",
+        "You need portfolio projects",
+        "You want real best practices"
+      ]
+    },
+    "levelLabel": "{level} level",
+    "ratingCount": "({n} ratings)",
+    "lessonsN": "{n} lessons",
+    "hoursN": "{n} hours",
+    "updated": "Updated {date}",
+    "off": "{n}% off",
+    "skillsN": "{n} skills you'll walk away with",
+    "curSummary": "{units} units · {lessons} lessons · {h}h {m}m · ",
+    "freeN": "{n} free previews",
+    "unitN": "Unit {n}",
+    "unitLessons": "{n} lessons",
+    "minutesN": "{n} min",
+    "years": "{n} years of experience",
+    "levelLessons": "{level} · {n} lessons",
+    "fromTotal": "from {n} ratings",
+    "noReviews": "No ratings yet",
+    "outOf5": "{n} out of 5",
+    "enrollFor": "Enroll for {price} EGP",
+    "ldDescription": "{title}",
+    "videoLessons": "{n} video lessons",
+    "noRatingsYet": "No ratings yet"
+  },
+  "Explorer": {
+    "clear": "Clear",
+    "sort": "Sort",
+    "close": "Close",
+    "filters": "Filters",
+    "clearFilters": "Clear filters",
+    "emptyText": "Try another keyword or remove a filter or two.",
+    "emptyTitle": "No courses match that",
+    "clearAll": "Clear all",
+    "remove": "Remove",
+    "searchLabel": "Search courses",
+    "searchPh": "Search by course, instructor or technology",
+    "instructor": "Instructor",
+    "rating": "Rating",
+    "duration": "Duration",
+    "maxPrice": "Max price",
+    "upTo": "up to",
+    "price": "Price",
+    "track": "Track",
+    "level": "Level",
+    "onSale": "On sale",
+    "sorts": {
+      "popular": "Most popular",
+      "rating": "Highest rated",
+      "price": "Lowest price",
+      "short": "Shortest"
+    },
+    "durs": {
+      "short": "Under 18 hours",
+      "mid": "18 – 25 hours",
+      "long": "Over 25 hours"
+    },
+    "ratingMin": "{n} & up",
+    "chipRating": "Rating {n}+",
+    "chipMax": "Up to {n} EGP",
+    "saleNow": "On sale now",
+    "courseCount": "{n} courses",
+    "egpN": "{n} EGP",
+    "filtersBtn": "Filters",
+    "resultOf": "of {n} courses",
+    "show": "Show {n} courses"
+  },
+  "CoursesPage": {
+    "title": "All courses",
+    "description": "Hands-on programming courses in Egyptian Arabic for beginners and pros: C++, Python, JavaScript, React, Data Structures and Algorithms. Filter by level or track.",
+    "schemaName": "Skillora Academy courses",
+    "crumb": "Courses",
+    "eyebrow": "{n} courses · all taught in Egyptian Arabic",
+    "heading": "Pick the course that starts your journey",
+    "text": "Every course has hands-on lessons, auto-graded exercises and a final project, plus a mentor who answers within 24 hours.",
+    "listLabel": "Course list"
+  },
+  "Breadcrumbs": {
+    "label": "Breadcrumb",
+    "home": "Home"
+  },
+  "Legal": {
+    "contentLabel": "Page content",
+    "updated": "Last updated: {date}"
+  },
+  "NotFound": {
+    "allCourses": "All courses",
+    "home": "Home",
+    "text": "The link may have changed or been mistyped. Head back home or look for a course.",
+    "heading": "This page doesn't exist",
+    "title": "Page not found"
+  },
+  "About": {
+    "meet": "Meet the instructors",
+    "seeCourses": "Browse courses",
+    "ctaText": "The first lesson of every course is free.",
+    "ctaTitle": "Ready to start?",
+    "believe": "What we believe in",
+    "statsLabel": "Our numbers",
+    "intro": "We started Skillora to fix a problem we kept seeing: people passionate about programming getting lost between scattered videos with nobody to guide them. So we built one place with a clear path, lessons in Egyptian Arabic, and a mentor who follows up with you.",
+    "heading": "Opening the way into programming for everyone who wants to do it right",
+    "eyebrow": "About Skillora",
+    "crumb": "About us",
+    "v4Text": "Clear prices, a refund if the course isn't right for you, and a verifiable certificate.",
+    "v4Title": "Full transparency",
+    "v3Text": "We measure our success by how many students got hired, not by how many videos we have.",
+    "v3Title": "Your job is our goal",
+    "v2Text": "Every question gets an answer within 24 hours, and every project is reviewed by a real mentor.",
+    "v2Title": "No question left behind",
+    "v1Text": "Every concept we explain is followed by an exercise, and every unit by a project. Programming is learned by doing.",
+    "v1Title": "Practice before talk",
+    "description": "Skillora Academy is an Egyptian programming academy that teaches in Egyptian Arabic, hands-on, with instructors who work in the industry.",
+    "title": "About us"
+  },
+  "Contact": {
+    "faqText": "The questions we get most, answered briefly.",
+    "faqTitle": "Your answer might already be here",
+    "faqEyebrow": "Before you send",
+    "intro": "A course question, a payment issue, or training for your team. Real people read every message and reply.",
+    "heading2": "and we'll get you there",
+    "heading1": "Tell us what you need,",
+    "crumb": "Contact us",
+    "schemaName": "Contact Skillora Academy",
+    "f4a": "Yes, we offer team packages at special prices with progress tracking for every member. Pick “Company training” in the form and leave your number.",
+    "f4q": "Do you train company and university teams?",
+    "f3link": "Verify a certificate",
+    "f3a": "It's issued once you finish every lesson in the course, and it has a unique ID any company can check on the verification page.",
+    "f3q": "How is the certificate issued, and can anyone verify it?",
+    "f2link": "Refund policy",
+    "f2a": "Yes, within 7 days of purchase if you've completed less than 20% of the course and haven't downloaded the certificate.",
+    "f2q": "Can I get a refund if I don't like the course?",
+    "f1a": "Don't pay again. Payment confirmation sometimes takes a few minutes. If an hour has passed, pick “Payment issue” in the form and add your order number, and we'll unlock the course or refund you.",
+    "f1q": "I paid and was charged, but the course didn't unlock. What do I do?",
+    "assistant": "AI assistant",
+    "supportDays": "of support a week",
+    "dayUnit": "days",
+    "maxReply": "max reply time",
+    "hourUnit": "hours",
+    "description": "A question about a course, a payment issue, or training for your company's team? Message us and we'll reply within one business day.",
+    "title": "Contact us"
+  },
+  "ContactForm": {
+    "toSend": "to send",
+    "privacy": "privacy policy",
+    "agree": "By sending you agree to the",
+    "draftSaved": "Your draft is saved on this device automatically.",
+    "message": "Your message",
+    "phone": "Mobile number",
+    "orderPh": "e.g. 1042",
+    "orderRef": "Order number",
+    "email": "Email",
+    "namePh": "Your full name",
+    "name": "Your name",
+    "topicLabel": "What's it about",
+    "humans": "Real humans reply, not a bot.",
+    "formTitle": "Send us a message",
+    "errRate": "You've sent a lot of messages in a row. Wait a few minutes and try again, or email us.",
+    "errMessage": "Write at least 10 characters.",
+    "errPhone": "Enter a valid Egyptian mobile number, like 01012345678.",
+    "errEmail": "That email doesn't look right.",
+    "errName": "Enter your name.",
+    "browse": "Browse courses",
+    "another": "Send another message",
+    "copyRef": "Copy tracking number",
+    "copied": "Copied",
+    "trackRef": "Tracking number",
+    "s3": "The reply reaches your email",
+    "workHours": "During business hours",
+    "s2": "A team member reads it personally",
+    "now": "Just now",
+    "s1": "Your message arrived",
+    "optional": "Optional",
+    "topics": {
+      "course": {
+        "label": "Course question",
+        "hint": "Content, level, where to start",
+        "ph": "e.g. I'm a total beginner. Should I start with C++ or web?"
+      },
+      "payment": {
+        "label": "Payment issue",
+        "hint": "Charged, coupon, refund",
+        "ph": "Tell us exactly what happened, when, and how you paid.",
+        "tip": "If you were charged but not enrolled, don't pay again. Your order number is in your dashboard under “My orders”."
+      },
+      "business": {
+        "label": "Company training",
+        "hint": "Team, university, custom package",
+        "ph": "Team size, their current level, and the technologies you need.",
+        "tip": "Leave your number and we'll call within one business day: a 15-minute call to understand your needs, then we send an offer."
+      },
+      "feedback": {
+        "label": "Suggestion or complaint",
+        "hint": "We read every message ourselves",
+        "ph": "What did you like, and what needs to improve?"
+      }
+    },
+    "thanks": "Got it, {name}. Thanks for reaching out",
+    "subject": "Topic: ",
+    "asAccount": "It'll be sent from your account, ",
+    "sending": "Sending…",
+    "send": "Send message"
+  },
+  "Support": {
+    "days": {
+      "Sat": "Sat",
+      "Sun": "Sun",
+      "Mon": "Mon",
+      "Tue": "Tue",
+      "Wed": "Wed",
+      "Thu": "Thu",
+      "Fri": "Fri"
+    },
+    "next": {
+      "today": "today at 10 AM",
+      "sat": "Saturday at 10 AM",
+      "tomorrow": "tomorrow at 10 AM"
+    },
+    "checking": "Checking on the support team…",
+    "online": "Support team is online now",
+    "offline": "Team is offline right now · we'll reply {next}",
+    "assistantPrompt": "I need quick help with something on the platform",
+    "instant": "Instant answer from the AI assistant",
+    "payment": "Payment issue",
+    "business": "Training for your company",
+    "emailMeta": "Email · reply within one business day",
+    "copied": "Copied",
+    "copyEmail": "Copy email",
+    "copiedTick": "Copied ✓",
+    "hours": "Support hours",
+    "openNow": "Open now",
+    "closedNow": "Closed now",
+    "daysLabel": "Support days",
+    "hoursText": "Saturday to Thursday, {open} AM to {close} PM Cairo time. Messages that arrive outside these hours get answered as soon as we open.",
+    "otherWays": "Other ways to reach us",
+    "fastest": "Fastest way",
+    "aiTitle": "The AI assistant answers in seconds, all day",
+    "aiText": "It knows the courses and prices and suggests where to start. If you need a human, send the form.",
+    "aiPrompt": "I have a question",
+    "askAi": "Ask the assistant",
+    "instagram": "Instagram · DMs and updates",
+    "whatsapp": "WhatsApp",
+    "verySoon": "Coming very soon",
+    "soon": "Soon"
+  },
+  "LegalDocs": {
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "How Skillora Academy collects, uses and protects your data.",
+      "updated": "October 2026",
+      "intro": "Your data is a trust. This page explains what we collect, why, and how we protect it.",
+      "sections": [
+        [
+          "Data we collect",
+          [
+            "Your name, email and phone number when you create an account.",
+            "Your course progress and exercise answers, to improve your experience.",
+            "Payment details are processed directly by certified payment gateways and are never stored with us."
+          ]
+        ],
+        [
+          "How we use it",
+          [
+            "To run your account and give you access to your courses.",
+            "To send important notifications such as payment confirmations and certificates.",
+            "To improve content based on aggregated data that doesn't identify you."
+          ]
+        ],
+        [
+          "Skillora assistant (AI)",
+          [
+            "Before you chat with the assistant as a visitor, we only ask for your name and mobile number so our team can reach you if you need more help.",
+            "Conversations are saved to improve answers and are sent to the AI provider (via OpenRouter) to generate a reply. Don't share passwords or bank details in the chat.",
+            "You can ask us to delete your conversations and number at any time."
+          ]
+        ],
+        [
+          "Analytics and cookies",
+          [
+            "We use Google Analytics only if you accept in the banner, to learn which pages are useful. Without your consent there's no tracking at all.",
+            "No advertising cookies, and we never sell data to anyone. You can change your choice by clearing the site's data in your browser."
+          ]
+        ],
+        [
+          "Data protection",
+          [
+            "All traffic to the site is encrypted with HTTPS.",
+            "Passwords are stored hashed, and nobody on the team can see them.",
+            "Access to student data is limited by clear permissions and logged."
+          ]
+        ],
+        [
+          "Your rights",
+          [
+            "You can request a copy of your data, or ask us to correct or delete it, at any time.",
+            "You can unsubscribe from marketing emails from any email you receive."
+          ]
+        ],
+        [
+          "Contact",
+          [
+            "For any privacy question, email us at hello@skillora.dev."
+          ]
+        ]
+      ]
+    },
+    "terms": {
+      "title": "Terms & conditions",
+      "description": "Terms of use for the Skillora Academy platform and courses.",
+      "updated": "October 2026",
+      "intro": "By using the platform you agree to these terms. We wrote them clearly and without jargon.",
+      "sections": [
+        [
+          "Your account",
+          [
+            "Accounts are personal and can't be shared. The platform limits how many devices each account can use.",
+            "You're responsible for keeping your password secret."
+          ]
+        ],
+        [
+          "Content",
+          [
+            "All content belongs to Skillora Academy and is protected by copyright.",
+            "Recording, republishing or selling the videos is not allowed."
+          ]
+        ],
+        [
+          "Payment",
+          [
+            "Prices are in Egyptian pounds and include taxes.",
+            "The final price is calculated at checkout after any valid discount code."
+          ]
+        ],
+        [
+          "Certificates",
+          [
+            "Certificates are issued after completing the course and submitting the final project.",
+            "Any certificate is revoked if it's shown to have been obtained improperly."
+          ]
+        ],
+        [
+          "Changes",
+          [
+            "We may update these terms, and we'll notify you before any significant change."
+          ]
+        ]
+      ]
+    },
+    "refund": {
+      "title": "Refund policy",
+      "description": "Get a full refund within 7 days of purchase as long as you've completed less than 20% of the course.",
+      "updated": "October 2026",
+      "intro": "We want you to buy with confidence. If the course isn't right for you, you get your money back.",
+      "sections": [
+        [
+          "Refund window",
+          [
+            "You can request a refund within 7 days of the purchase date."
+          ]
+        ],
+        [
+          "Conditions",
+          [
+            "You haven't completed more than 20% of the course content.",
+            "You haven't downloaded the certificate."
+          ]
+        ],
+        [
+          "How to request",
+          [
+            "From your student dashboard → Orders → Request a refund, or email hello@skillora.dev with your order number."
+          ]
+        ],
+        [
+          "When the money arrives",
+          [
+            "Cards: 5 to 14 business days depending on your bank.",
+            "Wallets and Fawry: within 3 business days."
+          ]
+        ]
+      ]
+    }
+  },
+  "Blog": {
+    "title": "Blog",
+    "description": "Practical articles on learning to code, Data Structures, and preparing for job interviews.",
+    "heading": "Read, understand, apply",
+    "text": "Short, focused articles that answer the questions you run into while learning to code.",
+    "listLabel": "Articles",
+    "featured": "Featured article",
+    "readMin": "{n} min read",
+    "min": "{n} min",
+    "ctaTitle": "Want to apply what you read?",
+    "ctaText": "Start the first lesson free in the course that fits you.",
+    "seeCourses": "Browse courses",
+    "more": "More articles"
+  },
+  "Instructors": {
+    "title": "Instructors",
+    "description": "Meet Skillora Academy's instructors: engineers working in the industry who teach in Egyptian Arabic and review students' code themselves.",
+    "eyebrow": "Teaching team",
+    "heading": "Learn from people who actually work in the industry",
+    "text": "Every instructor has years of real-world experience and reviews their students' code personally.",
+    "listLabel": "Instructor list",
+    "courseN": "{n} courses",
+    "years": "years of experience",
+    "students": "students",
+    "rating": "rating",
+    "about": "About",
+    "teaches": "Teaches",
+    "coursesBy": "Courses by {name}"
+  },
+  "Track": {
+    "crumb": "Tracks",
+    "start": "Start the track free",
+    "advisor": "Talk to an advisor",
+    "statCourses": "courses in order",
+    "statHours": "hours of content",
+    "statSkills": "core skills",
+    "planEyebrow": "Track plan",
+    "planTitle": "Walk through it step by step",
+    "courses": "Track courses",
+    "others": "Other tracks"
+  },
+  "Certificates": {
+    "title": "Verify a certificate",
+    "description": "Check that a Skillora Academy certificate is genuine by its ID in a second.",
+    "eyebrow": "For companies and employers",
+    "heading": "Verify any certificate in a second",
+    "text": "Every Skillora certificate has a unique ID. Enter it and the certificate details appear if it's genuine.",
+    "resultTitle": "Certificate verification result",
+    "valid": "Genuine, verified certificate",
+    "completed": "Completed ",
+    "instructor": "Instructor",
+    "issued": "Issue date",
+    "code": "Certificate ID",
+    "notFound": "No certificate with this ID",
+    "notFoundText": "Make sure the ID is typed correctly, or contact us if you need help.",
+    "tryAnother": "Try another ID",
+    "format": "IDs look like this: SK-7F3K-92",
+    "verify": "Verify",
+    "try": "Try: ",
+    "downloadPdf": "Download PDF"
+  },
+  "Auth": {
+    "createAccount": "Create a free account",
+    "loginHere": "Log in here",
+    "firstTime": "First time here? ",
+    "haveAccount": "Have an account? ",
+    "login": "Log in",
+    "createFree": "Create your free account",
+    "wait": "One moment…",
+    "remember": "Remember me on this device",
+    "privacy": "privacy policy",
+    "agree": "I agree to the",
+    "confirmPw": "Confirm password",
+    "forgot": "Forgot password?",
+    "password": "Password",
+    "email": "Email",
+    "namePh": "Your full name",
+    "name": "Name",
+    "noPhone": "I don't have my phone",
+    "useApp": "Use the app",
+    "confirm": "Confirm",
+    "code": "Code",
+    "recoveryCode": "Recovery code",
+    "totpHint": "Your account has two-step verification. Enter the code shown in your authenticator app.",
+    "recoveryHint": "Enter one of the recovery codes you saved.",
+    "welcome": "Welcome! Redirecting…",
+    "errAgree": "You need to accept the terms.",
+    "errConfirm": "The passwords don't match.",
+    "errPw": "Enter your password.",
+    "errPwRules": "Your password doesn't meet the requirements yet.",
+    "errEmail": "That email doesn't look right.",
+    "errName": "Enter your name.",
+    "showPw": "Show password",
+    "hidePw": "Hide password",
+    "rules": {
+      "len": "8+ characters",
+      "letter": "A letter",
+      "digit": "A number"
+    },
+    "terms": "terms",
+    "and": " and ",
+    "created": "Your account is ready. We sent a confirmation link to {email}.",
+    "tabLogin": "Log in",
+    "tabRegister": "Sign up",
+    "tabsLabel": "Account type",
+    "secure": "Your connection is encrypted, and passwords are stored hashed so nobody can see them.",
+    "shellTitle1": "Your path to programming is ",
+    "shellTitle2": "open",
+    "shellText": "Learn by coding from day one, with a mentor who answers you and a community that helps.",
+    "progress": "Your progress",
+    "unitOf": "Unit 4 of 6",
+    "newCert": "New certificate",
+    "learning": "students learning with us",
+    "firstFree": "The first lesson of every course is free, no card needed.",
+    "avatars": [
+      "Y",
+      "O",
+      "M",
+      "S"
+    ],
+    "back": "Back to log in",
+    "badLink": "This link is incomplete or was copied wrong. Request a new one and open it straight from the email.",
+    "newLink": "Request a new link",
+    "pwChanged": "Password changed",
+    "pwChangedText": "All your other devices were logged out. Log in with your new password.",
+    "checkEmail": "Check your email",
+    "sending": "Sending…",
+    "resendIn": "You can resend in ",
+    "seconds": " seconds",
+    "resend": "Resend the link",
+    "spam": "Can't find it? Check Spam or Promotions.",
+    "newPw": "New password",
+    "changePw": "Change password",
+    "sendLink": "Send me a reset link",
+    "pages": {
+      "login": {
+        "meta": "Log in",
+        "title": "Welcome back",
+        "text": "Log in and pick up where you left off."
+      },
+      "register": {
+        "meta": "Create a free account",
+        "title": "Start your programming journey",
+        "text": "A free account in under a minute, no credit card needed."
+      },
+      "forgot": {
+        "meta": "Forgot password",
+        "title": "Forgot your password?",
+        "text": "Enter your email and we'll send you a link to set a new password."
+      },
+      "reset": {
+        "meta": "New password",
+        "title": "Set a new password",
+        "text": "At least 8 characters, with letters and numbers."
+      },
+      "verified": {
+        "meta": "Email confirmation",
+        "okTitle": "Your email is confirmed",
+        "badTitle": "This link doesn't work",
+        "okText": "Your account is ready. Let's go.",
+        "badText": "It may have expired or been copied incompletely.",
+        "browse": "Browse courses",
+        "askNew": "Log in and request a new confirmation link. ",
+        "login": "Log in"
+      }
+    },
+    "demoTitle": "Demo account — click to fill in"
+  },
+  "Checkout": {
+    "gatewaySafe": "Payment happens on the gateway's secure page, and we never see your card details.",
+    "transferSafe": "We review every transfer by hand, and the screenshot is only visible to our accounts team.",
+    "toTransfer": "Continue to transfer",
+    "enrollFree": "Enroll for free",
+    "preparing": "Preparing payment…",
+    "paused": "Payments are paused for now. Contact us and we'll enroll you manually.",
+    "howPay": "How would you like to pay?",
+    "discount": "Discount",
+    "coursePrice": "Course price",
+    "apply": "Apply",
+    "checking": "Checking",
+    "removeCode": "Remove code",
+    "coupon": "Discount code",
+    "resend": "Resend the link",
+    "verifyText": "We sent you a confirmation link when you signed up. Open it and come back here to continue.",
+    "verifyFirst": "Confirm your email first",
+    "track": "Track the order",
+    "reviewingText": "We received the transfer screenshot for this course. Once we confirm it, you'll get an email and the course unlocks.",
+    "reviewing": "We're reviewing your transfer",
+    "continue": "Continue learning",
+    "enrolled": "You're enrolled in this course",
+    "summary": "Order summary",
+    "refundLink": "Refund policy",
+    "refundTitle": "7-day refund guarantee",
+    "cert": "Verifiable certificate",
+    "lifetime": "Lifetime access and free updates",
+    "includes": "What you get with enrollment",
+    "stepsLabel": "Enrollment steps",
+    "steps": [
+      "Account",
+      "Payment",
+      "Start learning"
+    ],
+    "methods": {
+      "paymob": {
+        "title": "Card or wallet",
+        "text": "Visa · Mastercard · Meeza · Vodafone Cash",
+        "note": "Instant access"
+      },
+      "kashier": {
+        "title": "Card or wallet",
+        "text": "Visa · Mastercard · Meeza · wallets",
+        "note": "Instant access"
+      },
+      "fawry": {
+        "title": "Fawry",
+        "text": "Pay cash at any Fawry outlet with a reference number",
+        "note": "Unlocks once you pay"
+      },
+      "transfer": {
+        "title": "Manual transfer",
+        "text": "InstaPay · wallet · bank account",
+        "note": "Unlocks after review"
+      }
+    },
+    "byLevel": "{instructor} · {level} level",
+    "lessonsN": "{n} lessons",
+    "hoursN": "{n} hours",
+    "ratingN": "{n} rating",
+    "refundText": "If the course isn't right for you, you get a full refund within 7 days as long as you've completed less than 20% of it. ",
+    "percentOff": "{n}% off",
+    "fixedOff": "{n} EGP off",
+    "total": "Total",
+    "free": "Free",
+    "payN": "Pay {n} EGP",
+    "meta": "Complete enrollment",
+    "newCourse": "New course"
+  },
+  "Transfer": {
+    "step3": "We review, unlock the course, and email you as soon as it's open.",
+    "submit": "Send for review",
+    "uploading": "Uploading…",
+    "namePh": "Mohamed Ahmed Ali",
+    "nameLabel": "Your full three-part name as on the transfer",
+    "proofLabel": "Transfer screenshot",
+    "dropHint": "A clear image showing the amount, date and transaction ID · up to 5 MB",
+    "dropTitle": "Drag the screenshot here or tap to choose",
+    "removeImage": "Remove image",
+    "change": "Change",
+    "ready": "Screenshot ready",
+    "previewAlt": "Transfer screenshot preview",
+    "uploadTitle": "Transferred? Send us the screenshot",
+    "step2": "Upload proof of transfer",
+    "openInstapay": "Open InstaPay and pay directly",
+    "accountNumber": "Account number",
+    "walletNumber": "Wallet number",
+    "orPhone": "Or mobile number",
+    "instapayAddress": "InstaPay address",
+    "methodLabel": "Transfer method",
+    "step1": "Transfer exactly this amount",
+    "rejectedTitle": "We couldn't confirm your previous transfer",
+    "errNetwork": "We can't reach the server. Check your connection and try again.",
+    "errGeneric": "Something went wrong. Try again.",
+    "errRate": "Too many attempts. Wait a bit and try again.",
+    "errAccount": "Enter the number you transferred from.",
+    "errName": "Enter your full three-part name as it appears on the transfer.",
+    "errProof": "Upload the transfer screenshot.",
+    "errSize": "The image is larger than 5 MB.",
+    "errImage": "Upload an image (JPG, PNG or WEBP).",
+    "meta": {
+      "instapay": {
+        "label": "InstaPay",
+        "account": "Mobile number you transferred from",
+        "hint": "The number linked to your InstaPay account"
+      },
+      "wallet": {
+        "label": "Wallet",
+        "account": "Wallet number you transferred from",
+        "hint": "Vodafone Cash, Etisalat Cash, Orange Cash, WE Pay"
+      },
+      "bank": {
+        "label": "Bank transfer",
+        "account": "Account number or IBAN you transferred from",
+        "hint": "Exactly as it appears on the transfer receipt"
+      }
+    },
+    "copied": "Copied",
+    "copy": "Copy",
+    "expired": "expired",
+    "hours": "{n} hours",
+    "minutes": "{n} minutes",
+    "rejectedText": "“{reason}” — upload the proof again and we'll review it right away.",
+    "orderOf": "{course} · order ",
+    "inName": "In the name of ",
+    "noteRef": "Transfer the full amount in one transaction. If the app asks for a note, write the order number ",
+    "held": "This order is held for you for {time}; after that the code and price may change."
+  },
+  "Result": {
+    "browse": "Browse courses",
+    "retry": "Try again",
+    "start": "Start learning",
+    "r4": "Course unlocks",
+    "r3": "Accounts team review",
+    "r2": "Uploaded the screenshot",
+    "r1": "Transferred the amount",
+    "dontClose": "Don't close the page, this takes seconds.",
+    "waitingText": "Confirmation sometimes takes a few minutes. You'll get an email as soon as it's confirmed.",
+    "reviewText": "We're matching the screenshot with the transfer we received. Once confirmed you'll get an email, and this page updates by itself.",
+    "failedText": "You weren't charged. If you were, it will be refunded automatically within days.",
+    "expiredText": "The hold time passed without payment. Start a new order in a second.",
+    "paidText": "Your enrollment is active, and you can start the first lesson now.",
+    "confirming": "Confirming payment…",
+    "waitingTitle": "Still waiting for confirmation",
+    "reviewTitle": "We got your transfer and we're reviewing it",
+    "failedTitle": "The payment didn't go through",
+    "expiredTitle": "The order expired",
+    "paidTitle": "Congrats! You're in the course",
+    "payTransfer": "Pay by transfer",
+    "noOrder": "The order number is missing from the link.",
+    "amount": "Amount",
+    "free": "Free",
+    "orderNo": "Order number",
+    "from": "From",
+    "myOrders": "My orders",
+    "meta": "Payment result"
+  },
+  "Student": {
+    "logout": "Log out",
+    "help": "Need help?",
+    "browse": "Browse courses",
+    "nextPath": "Find your next path",
+    "askAi": "Ask the assistant",
+    "shortcuts": "Shortcuts",
+    "sections": "My dashboard sections",
+    "activeStudent": "Active student",
+    "continueTransfer": "Continue transfer",
+    "reupload": "Upload proof again",
+    "noOrders": "No orders yet",
+    "ordersText": "Every payment and enrollment you've made.",
+    "ordersTitle": "My orders",
+    "changePw": "Change password",
+    "confirmPw": "Confirm new password",
+    "newPw": "New password",
+    "currentPw": "Current password",
+    "passwordHint": "When you change it, we log out every other device signed in to your account.",
+    "password": "Password",
+    "save": "Save",
+    "email": "Email",
+    "name": "Name",
+    "detailsHint": "This is the name printed on new certificates.",
+    "details": "Your details",
+    "settingsText": "Your details and account security.",
+    "settingsTitle": "Settings",
+    "saved": "Saved",
+    "copyLink": "Copy link",
+    "open": "Open",
+    "certConfirms": "This certificate confirms that",
+    "noCertsText": "Finish every lesson in any course and claim your certificate from your dashboard.",
+    "noCerts": "No certificates yet",
+    "certsText": "Every certificate has a public verification link you can add to your CV or LinkedIn.",
+    "certsTitle": "My certificates",
+    "sendReview": "Submit review",
+    "updateReview": "Update review",
+    "reviewPh": "What did you like most? What could be better?",
+    "optional": "(optional)",
+    "rating": "Rating",
+    "reviewTitle": "What did you think of the course?",
+    "close": "Close",
+    "pickStars": "Choose a star rating.",
+    "nav": {
+      "home": "Home",
+      "certificates": "My certificates",
+      "orders": "My orders",
+      "settings": "Settings"
+    },
+    "status": {
+      "paid": "Paid",
+      "pending": "Awaiting payment",
+      "review": "Reviewing transfer",
+      "failed": "Failed",
+      "expired": "Expired",
+      "refunded": "Refunded"
+    },
+    "codeLabel": " · code ",
+    "completedCourse": "Completed ",
+    "issued": "Issue date",
+    "copied": "Copied",
+    "stars": [
+      "",
+      "Bad",
+      "Not great",
+      "Good",
+      "Very good",
+      "Excellent"
+    ],
+    "outOf5": "{n} out of 5",
+    "tellMore": "Tell us more ",
+    "meta": "My dashboard",
+    "invoice": "Invoice"
+  },
+  "StudentHome": {
+    "notStarted": "Not started yet",
+    "today": "today",
+    "yesterday": "yesterday",
+    "daysAgo": "{n} days ago",
+    "statCourses": "courses enrolled",
+    "statLessons": "lessons completed",
+    "statHours": "hours learned",
+    "statCerts": "certificates",
+    "hello": "Hi, {name} 👋",
+    "activeWeek": "You learned on {n} days this week. Keep it up!",
+    "newWeek": "Let's start a new week, even with just one lesson.",
+    "activityLabel": "Your activity in the last 7 days",
+    "activityTitle": "Your activity this week",
+    "learned": "Learned",
+    "resume": "Pick up where you left off · {when}",
+    "doneOf": "{done} of {total} lessons",
+    "nextUp": " · Next: ",
+    "continue": "Continue",
+    "start": "Start",
+    "noCourses": "You're not enrolled in any course yet",
+    "noCoursesText": "Pick your first course. The first lesson of every course is free.",
+    "browse": "Browse courses",
+    "myCourses": "My courses",
+    "otherCourses": "More courses",
+    "finished": "Completed",
+    "lastActivity": "{instructor} · last active {when}",
+    "certificate": "Certificate",
+    "claim": "Claim your certificate",
+    "yourReview": "Your rating: {n} out of 5, edit it",
+    "rate": "Rate the course",
+    "rateShort": "Rate"
+  },
+  "Learn": {
+    "close": "Close",
+    "lessons": "Lessons",
+    "navLabel": "Lesson navigation",
+    "markDone": "Mark as complete",
+    "doneLesson": "You finished this lesson",
+    "rewatch": "Watch again",
+    "lessonDone": "Lesson complete!",
+    "backCourse": "Back to the course page",
+    "free": "Free",
+    "closeMenu": "Close menu",
+    "content": "Course content",
+    "backCourses": "Back to courses",
+    "notFound": "This course doesn't exist.",
+    "watching": "Now watching",
+    "locked": "Locked",
+    "completed": "Completed",
+    "retry": "Try again",
+    "failed": "The video won't play",
+    "continueHere": "Continue here",
+    "otherDevice": "Your account is playing on another device",
+    "enroll": "Enroll in the course",
+    "subscribersText": "Enroll in the course to unlock every lesson, exercise and the certificate.",
+    "subscribers": "This lesson is for enrolled students",
+    "processingText": "This lesson is still uploading or processing. It'll appear here as soon as it's ready.",
+    "processing": "The video is being prepared",
+    "preparing": "Preparing the lesson…",
+    "fs": "Full screen",
+    "exitFs": "Exit full screen",
+    "donePct": "{n}% complete",
+    "doneOf": "{done} of {total} lessons",
+    "unlockAll": "Unlock all lessons",
+    "nextLabel": "Next: {title}",
+    "nextLesson": "Next lesson",
+    "position": "Unit {unit} · Lesson {n} of {total}",
+    "sectionMin": "{section} · {n} min",
+    "prev": "Previous",
+    "next": "Next",
+    "oneDevice": "{message} An account can play on one device at a time.",
+    "meta": "Learning space",
+    "takenOver": "Your account started playing on another device, so we stopped it here."
+  },
+  "Assistant": {
+    "disclaimer": "The assistant can make mistakes. Double-check important information.",
+    "send": "Send",
+    "stop": "Stop",
+    "inputLabel": "Your message",
+    "inputPh": "Type your question…",
+    "notHelpful": "Not helpful",
+    "helpful": "Helpful answer",
+    "typing": "Typing",
+    "pathfinder": "Find your path in a minute",
+    "emptyText": "Ask me about the courses, or anything about programming.",
+    "helloGuest": "Hi there!",
+    "wait": "One moment",
+    "close": "Close",
+    "newChat": "New conversation",
+    "title": "Skillora assistant",
+    "openAssistant": "Open the Skillora assistant",
+    "closeAssistant": "Close the assistant",
+    "privacy": "Privacy",
+    "phone": "Mobile number",
+    "namePh": "Your name",
+    "name": "Name",
+    "leadText": "Just your name and number, so we can call you if you need more help.",
+    "leadTitle": "Before we start 👋",
+    "errPhone": "Enter your mobile number.",
+    "errName": "Enter your name.",
+    "prompts": {
+      "public": [
+        "Which course should I start with if I'm a total beginner?",
+        "How much are the courses, and are there discounts?",
+        "What's the difference between Python and C++?"
+      ],
+      "course": [
+        "Summarize this course in bullet points",
+        "Is this course right for my level?",
+        "What do I need before I start it?"
+      ],
+      "lesson": [
+        "Summarize this lesson",
+        "Explain the idea with a simple example",
+        "Give me an exercise on this lesson"
+      ],
+      "student": [
+        "What should I study today?",
+        "Make me a study plan for the week",
+        "Which course should I take after the one I'm finishing?"
+      ]
+    },
+    "start": "Let's start",
+    "private": "Your details aren't shared with anyone. ",
+    "inLesson": "Here with you in this lesson",
+    "knowsCourse": "Knows everything about this course",
+    "helloStudent": "Hi {name}, how can I help?",
+    "fast": "Replies in seconds",
+    "helloName": "Hi, {name}!"
+  },
+  "Misc": {
+    "cookiesLabel": "Cookie consent",
+    "cookiesTitle": "Help us improve the site",
+    "cookiesText": "We use Google Analytics to learn which pages help you. No ads, no selling data. ",
+    "details": "Details",
+    "decline": "No, thanks",
+    "accept": "Accept",
+    "theme": "Toggle dark mode",
+    "logo": "Skillora Academy — Home",
+    "choose": "Choose…",
+    "collapseAll": "Collapse all",
+    "expandAll": "Expand all",
+    "courseSections": "Course sections"
+  },
+  "Path": {
+    "later": "Finish later",
+    "back": "Back",
+    "askAi": "Ask the assistant",
+    "restart": "Start over",
+    "about": "About",
+    "hoursContent": "hours of content",
+    "courses": "courses",
+    "noSignup": "No sign-up, and we don't ask for any personal data.",
+    "start": "Let's start",
+    "aboutLabel": "The questions are about",
+    "introText": "and we're done. Then we'll recommend the path and courses in order, sized to your time.",
+    "introTitle": "Not sure where to start?",
+    "close": "Close",
+    "title": "Find your path in a minute",
+    "q": {
+      "goal": {
+        "title": "What do you want to achieve?",
+        "hint": "There's no wrong answer, pick the closest one.",
+        "o": {
+          "job": "A job at a company",
+          "freelance": "Freelance work",
+          "college": "Excel at college and contests",
+          "hobby": "Explore and understand programming"
+        }
+      },
+      "level": {
+        "title": "How much programming experience do you have?",
+        "hint": "So we start from the right point.",
+        "o": {
+          "zero": "I've never written code",
+          "basics": "I know the basics",
+          "pro": "I work or have built projects"
+        }
+      },
+      "field": {
+        "title": "What excites you most?",
+        "hint": "Still unsure? Pick \"Not sure yet\" and we'll recommend.",
+        "o": {
+          "web": "Websites and apps",
+          "data": "Data and AI",
+          "logic": "Problem solving and algorithms",
+          "unsure": "Not sure yet"
+        }
+      },
+      "time": {
+        "title": "How much can you study each week?",
+        "hint": "We'll size the plan to your time.",
+        "o": {
+          "3": "2 – 3 hours",
+          "6": "5 – 6 hours",
+          "10": "10 hours or more"
+        }
+      }
+    },
+    "preview": [
+      "Goal",
+      "Experience",
+      "Interest",
+      "Time"
+    ],
+    "introMeta": "{n} questions · under a minute",
+    "planReady": "Here's the plan that fits you",
+    "qOf": "Question {n} of {total}",
+    "introBold": "{n} quick questions",
+    "introLead": "You'll answer ",
+    "weeks": "{n, plural, =1 {# week} other {# weeks}} at your pace",
+    "courseMeta": "{level} · {hours} hrs · {price} EGP",
+    "askPrompt": "You recommended the \"{track}\" track. What's my first step?",
+    "firstCourse": "Start with the first course"
+  },
+  "Faq": {
+    "title": "FAQ",
+    "description": "Quick answers about courses, payments, certificates and your account at Skillora.",
+    "crumb": "FAQ",
+    "eyebrow": "Help center",
+    "heading": "Got a question? The answer is probably here",
+    "intro": "We collected the questions we hear most. If yours is not here, our team replies within one business day.",
+    "search": "Search the questions…",
+    "empty": "No question matches that word. Try another one or contact us.",
+    "stillTitle": "Still need help?",
+    "stillText": "Send us a message and we will reply within one business day.",
+    "stillCta": "Contact us",
+    "cats": {
+      "general": "General",
+      "courses": "Courses",
+      "payments": "Payments",
+      "certificates": "Certificates",
+      "account": "Account"
+    },
+    "items": {
+      "general": [
+        [
+          "Who can study at Skillora?",
+          "Anyone who wants to learn programming: students, graduates or career changers. Every track starts from zero."
+        ],
+        [
+          "Are the courses online or in person?",
+          "Fully online. Study when it suits you, with a weekly live session with your mentor."
+        ],
+        [
+          "Do I need a powerful laptop?",
+          "No. Any device with a modern browser is enough for most courses."
+        ]
+      ],
+      "courses": [
+        [
+          "Can I try before I buy?",
+          "Yes, the first lesson of every course is free, no account needed."
+        ],
+        [
+          "How long do I keep a course?",
+          "Lifetime access, and every course update reaches you for free."
+        ],
+        [
+          "Who helps me when I get stuck?",
+          "Ask the AI assistant any time, or your mentor in the weekly session."
+        ],
+        [
+          "Are there hands-on projects?",
+          "Every course ends with a project your mentor reviews, ready for your portfolio."
+        ]
+      ],
+      "payments": [
+        [
+          "Which payment methods do you accept?",
+          "Cards (Visa/Mastercard/Meeza), mobile wallets, Fawry, or InstaPay/bank transfer."
+        ],
+        [
+          "Can I get a refund?",
+          "Yes, a full refund within 14 days if you have watched less than 30% of the course."
+        ],
+        [
+          "Where do I enter a coupon?",
+          "On the checkout page, before paying. Try SAVE20."
+        ]
+      ],
+      "certificates": [
+        [
+          "Do I get a certificate?",
+          "Yes. Finish every lesson and claim it from your dashboard."
+        ],
+        [
+          "Can people verify my certificate?",
+          "Every certificate has a code and a public link anyone can check on the verification page."
+        ]
+      ],
+      "account": [
+        [
+          "I forgot my password. What now?",
+          "On the login page click \"Forgot password\" and we will email you a reset link."
+        ],
+        [
+          "Can I change the name on my certificate?",
+          "Change your name in settings before claiming; the name is fixed when the certificate is issued."
+        ]
+      ]
+    },
+    "all": "All"
+  },
+  "Pricing": {
+    "title": "Plans & pricing",
+    "description": "Buy one course or subscribe to all of them. Clear prices, no hidden fees.",
+    "crumb": "Pricing",
+    "eyebrow": "Pricing",
+    "heading": "Pick the way that fits you",
+    "intro": "One course at its price, or a subscription that unlocks everything. Cancel any time.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "Save 30%",
+    "perMonth": "/ month",
+    "perYear": "/ year",
+    "once": "one-time",
+    "popular": "Most popular",
+    "currency": "EGP",
+    "plans": {
+      "single": {
+        "name": "Single course",
+        "text": "Buy only the course you need.",
+        "price": "From 750",
+        "cta": "Browse courses",
+        "features": [
+          "Lifetime access to the course",
+          "Final project reviewed by a mentor",
+          "Verifiable certificate",
+          "AI assistant support"
+        ]
+      },
+      "pro": {
+        "name": "Skillora Pro",
+        "text": "Every course, now and later.",
+        "cta": "Start subscription",
+        "features": [
+          "All courses and tracks",
+          "Weekly session with a mentor",
+          "Code review on every project",
+          "Certificates for every course",
+          "Priority support"
+        ]
+      },
+      "team": {
+        "name": "Teams & companies",
+        "text": "Train your team with tracking and reports.",
+        "price": "Contact us",
+        "cta": "Talk to sales",
+        "features": [
+          "Seats for your whole team",
+          "Progress dashboard",
+          "Tracks tailored to your work",
+          "Tax invoices",
+          "Dedicated account manager"
+        ]
+      }
+    },
+    "compare": "Compare plans",
+    "feature": "Feature",
+    "faqTitle": "Payment questions",
+    "faqCta": "All questions",
+    "guarantee": "14-day money-back guarantee",
+    "guaranteeText": "If a course is not for you, get a full refund within 14 days.",
+    "rows": [
+      [
+        "Courses",
+        "1",
+        "All",
+        "All"
+      ],
+      [
+        "Mentor sessions",
+        "—",
+        "Weekly",
+        "On demand"
+      ],
+      [
+        "Code review",
+        "Final project",
+        "Every project",
+        "Every project"
+      ],
+      [
+        "Certificates",
+        "✓",
+        "✓",
+        "✓"
+      ],
+      [
+        "Manager reports",
+        "—",
+        "—",
+        "✓"
+      ]
+    ]
+  },
+  "Testimonials": {
+    "title": "Testimonials",
+    "description": "Skillora students on their courses and mentors.",
+    "crumb": "Testimonials",
+    "eyebrow": "Success stories",
+    "heading": "Our students say it better than we do",
+    "intro": "Real ratings from students after finishing their courses.",
+    "avg": "Average rating",
+    "reviews": "reviews",
+    "students": "students",
+    "recommend": "recommend us",
+    "cta": "Start your story",
+    "ctaText": "The first lesson of every course is free.",
+    "on": "on"
+  },
+  "Teach": {
+    "title": "Teach with us",
+    "description": "Join Skillora instructors: publish your course, reach thousands of students and earn on every sale.",
+    "crumb": "Teach with us",
+    "eyebrow": "For instructors",
+    "heading": "Teach what you know to thousands of students",
+    "intro": "You bring the knowledge; we handle filming, editing, marketing and payments.",
+    "apply": "Apply now",
+    "how": "How it works",
+    "stats": [
+      [
+        "5,000+",
+        "active students"
+      ],
+      [
+        "70%",
+        "your share of every sale"
+      ],
+      [
+        "4.8",
+        "average instructor rating"
+      ]
+    ],
+    "perks": [
+      [
+        "A fair share",
+        "You keep 70% of every sale of your course, paid monthly."
+      ],
+      [
+        "Studio & editing",
+        "We help with filming, audio and editing until the course looks professional."
+      ],
+      [
+        "A ready audience",
+        "Your course reaches thousands of students through tracks and the newsletter."
+      ],
+      [
+        "A full dashboard",
+        "Follow your students, reviews and earnings in real time."
+      ]
+    ],
+    "steps": [
+      [
+        "Apply",
+        "Send your experience and course idea through the form."
+      ],
+      [
+        "Plan",
+        "We agree on the syllabus and the final project together."
+      ],
+      [
+        "Record",
+        "Film the lessons; our team reviews and edits them."
+      ],
+      [
+        "Publish & earn",
+        "The course goes live and you earn from the first student."
+      ]
+    ],
+    "formTitle": "Apply as an instructor",
+    "name": "Name",
+    "email": "Email",
+    "topic": "What will you teach?",
+    "topicPh": "e.g. React for professionals",
+    "exp": "Years of experience",
+    "link": "Portfolio link (GitHub / LinkedIn)",
+    "about": "A short bio",
+    "send": "Send application",
+    "sent": "Application received! We will contact you within 3 business days.",
+    "required": "This field is required."
+  },
+  "Soon": {
+    "title": "Coming soon",
+    "description": "Something new is coming to Skillora.",
+    "tag": "Coming very soon",
+    "heading": "The AI track is on its way",
+    "text": "A full track from Python to building AI-powered apps. Leave your email to hear the moment it opens, with 30% off for early subscribers.",
+    "days": "days",
+    "hours": "hours",
+    "minutes": "minutes",
+    "seconds": "seconds",
+    "email": "Your email",
+    "notify": "Notify me",
+    "done": "Done! We will email you when it opens.",
+    "back": "Back to home"
+  },
+  "Maintenance": {
+    "title": "Maintenance",
+    "description": "The site is down for a short maintenance.",
+    "tag": "Scheduled maintenance",
+    "heading": "Improving the platform, back shortly",
+    "text": "We are rolling out updates to make things faster. Your progress and courses are safe; we expect to be back within an hour.",
+    "progress": "Progress",
+    "eta": "Expected back",
+    "etaValue": "Within 60 minutes",
+    "status": "Service status",
+    "services": [
+      [
+        "Website",
+        "Maintenance"
+      ],
+      [
+        "Player",
+        "Maintenance"
+      ],
+      [
+        "Payments",
+        "Operational"
+      ],
+      [
+        "Support",
+        "Operational"
+      ]
+    ],
+    "contact": "Need something urgent?",
+    "contactCta": "Contact support"
+  },
+  "Elements": {
+    "title": "UI elements",
+    "description": "Every Skillora component on one page: typography, colors, buttons, forms, cards and more.",
+    "crumb": "UI elements",
+    "eyebrow": "UI Kit",
+    "heading": "Every component of the template in one place",
+    "intro": "Use this page as a reference while you build new pages. Every element supports Arabic, English and dark mode."
+  }
+}

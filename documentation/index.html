@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skillora Documentation</title>
+<meta name="description" content="Documentation for Skillora, a bilingual online academy template built with Next.js 16, React 19 and Tailwind CSS 4.">
+<meta name="theme-color" content="#2563eb">
+<style>
+:root {
+  --brand: #2563eb; --brand-2: #22d3ee; --ink: #0f172a; --ink-2: #334155; --muted: #64748b;
+  --bg: #f5f7fb; --surface: #fff; --line: #e2e8f0; --code-bg: #0b1220; --code-fg: #e2e8f0;
+  --radius: 14px; --sidebar: 270px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-font-smoothing: antialiased; }
+body { margin: 0; font: 16px/1.75 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+a { color: var(--brand); text-decoration: none; } a:hover { text-decoration: underline; }
+h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; }
+h2 { font-size: 1.7rem; margin: 0 0 .75rem; } h3 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; }
+p, li { color: var(--ink-2); }
+code { font: .9em ui-monospace, "JetBrains Mono", Menlo, monospace; background: #eef2ff; color: #1e3a8a; padding: .12em .4em; border-radius: 6px; }
+pre { background: var(--code-bg); color: var(--code-fg); padding: 1rem 1.25rem; border-radius: var(--radius); overflow-x: auto; font: 14px/1.6 ui-monospace, Menlo, monospace; }
+pre code { background: none; color: inherit; padding: 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--surface); border-radius: var(--radius); overflow: hidden; box-shadow: 0 1px 2px rgb(15 23 42 / .05); }
+th, td { text-align: left; padding: .65rem .9rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: #f8fafc; font-weight: 700; }
+.layout { display: grid; grid-template-columns: var(--sidebar) 1fr; min-height: 100vh; }
+aside { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--code-bg); color: #cbd5e1; padding: 1.5rem 1rem; }
+aside .brand { display: flex; align-items: center; gap: .6rem; color: #fff; font-weight: 900; font-size: 1.15rem; padding: 0 .5rem 1.25rem; }
+aside .brand span { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); }
+aside a { display: block; color: #cbd5e1; padding: .4rem .75rem; border-radius: 8px; font-size: 14.5px; }
+aside a:hover { background: rgb(255 255 255 / .06); color: #fff; text-decoration: none; }
+aside .group { margin: 1.1rem .75rem .35rem; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #64748b; }
+main { padding: 3rem clamp(1.25rem, 4vw, 4rem); max-width: 980px; }
+section { background: var(--surface); border-radius: 20px; padding: 2rem clamp(1.25rem, 3vw, 2.25rem); margin-bottom: 1.5rem; box-shadow: 0 1px 2px rgb(15 23 42 / .04), 0 10px 30px -18px rgb(15 23 42 / .18); }
+.hero { background: linear-gradient(135deg, #0b1220, #1e3a8a); color: #fff; }
+.hero h1 { font-size: clamp(2rem, 4vw, 2.75rem); margin: .25rem 0 .75rem; } .hero p { color: #cbd5e1; max-width: 640px; }
+.pill { display: inline-block; font-size: 12px; font-weight: 800; padding: .25rem .65rem; border-radius: 999px; background: rgb(34 211 238 / .15); color: var(--brand-2); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .75rem; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; }
+.card b { display: block; color: var(--ink); } .card small { color: var(--muted); }
+.note { border-left: 4px solid var(--brand); background: #eff6ff; padding: .75rem 1rem; border-radius: 8px; color: #1e3a8a; }
+.warn { border-left-color: #f59e0b; background: #fffbeb; color: #78350f; }
+@media (max-width: 860px) { .layout { grid-template-columns: 1fr; } aside { position: static; height: auto; } }
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand"><span>🎓</span>Skillora Docs</div>
+  <div class="group">Start</div>
+  <a href="#intro">Introduction</a><a href="#included">What's included</a><a href="#install">Installation</a><a href="#structure">Project structure</a>
+  <div class="group">Customise</div>
+  <a href="#languages">Languages & RTL</a><a href="#theming">Colors, fonts & logo</a><a href="#content">Content & data</a><a href="#pages">Pages</a><a href="#nav">Navigation</a>
+  <div class="group">Features</div>
+  <a href="#demo">Demo back end</a><a href="#checkout">Checkout & payments</a><a href="#player">Lesson player</a><a href="#assistant">AI assistant</a><a href="#seo">SEO</a>
+  <div class="group">Ship</div>
+  <a href="#api">Connect your API</a><a href="#deploy">Deployment</a><a href="#credits">Credits</a><a href="#changelog">Changelog & support</a>
+</aside>
+<main>
+
+<section class="hero" id="intro">
+  <span class="pill">v1.0.0 · Next.js 16 · React 19 · Tailwind 4</span>
+  <h1>Skillora — Online Academy Template</h1>
+  <p>A bilingual (Arabic RTL + English) template for online academies and course platforms. It covers the whole learning journey: browsing, buying, studying, tracking progress and earning certificates — and runs with no back end thanks to a built-in demo API.</p>
+  <p>Thank you for your purchase. This guide takes you from <code style="background:rgb(255 255 255 / .1);color:#fff">npm install</code> to production.</p>
+</section>
+
+<section id="included">
+  <h2>What's included</h2>
+  <div class="grid">
+    <div class="card"><b>30+ pages</b><small>Marketing, catalog, learning, account and utility pages</small></div>
+    <div class="card"><b>Arabic + English</b><small>RTL by default, English under /en</small></div>
+    <div class="card"><b>Light & dark</b><small>Token based, animated toggle</small></div>
+    <div class="card"><b>Checkout flow</b><small>Coupons, 4 payment methods, receipts</small></div>
+    <div class="card"><b>Lesson player</b><small>Resume, progress, completion</small></div>
+    <div class="card"><b>Student dashboard</b><small>Stats, streak, orders, certificates</small></div>
+    <div class="card"><b>AI assistant</b><small>Streaming chat widget</small></div>
+    <div class="card"><b>UI kit</b><small>/elements shows every component</small></div>
+  </div>
+</section>
+
+<section id="install">
+  <h2>Installation</h2>
+  <p>Requires <b>Node.js 20.9+</b>.</p>
+<pre><code>npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm run start    # serve the production build</code></pre>
+  <p>Sign in with the demo account <code>student@skillora.dev</code> / <code>skillora123</code> (the login page fills it in with one click). Try the coupons <code>SAVE20</code> and <code>FREE100</code> at checkout.</p>
+  <p class="note">Demo data (enrollments, orders, certificates) is stored in the browser's <code>localStorage</code> under <code>skillora:demo:v1</code>. Clear it to start fresh.</p>
+</section>
+
+<section id="structure">
+  <h2>Project structure</h2>
+<pre><code>messages/ar.json, en.json     UI copy (next-intl)
+public/                       logo.png, icon.svg, fonts/, media/demo-lesson.mp4
+src/app/[locale]/             pages (App Router); layout.jsx is the shell
+src/app/globals.css           design tokens, utilities, animations
+src/components/layout/        Navbar, PagesMenu, Footer, UserMenu, LanguageSwitch
+src/components/home/          landing sections, CourseCard
+src/components/course/        tabs, accordion, curriculum helpers
+src/components/checkout/      CheckoutPanel, CheckoutResult, TransferPay
+src/components/learn/         LearnApp, Player
+src/components/student/       dashboard screens
+src/components/pages/         Pricing, FAQ, Teach, Coming soon, Elements kit
+src/components/ui/            Button, form controls, Logo, tones, Preloader …
+src/data/demo/catalog.json    courses, instructors, posts and reviews (ar + en)
+src/data/demo/settings.js     demo account, coupons, payment methods, video
+src/data/home.js, home.en.js  landing page content
+src/data/testimonials.js      testimonials page
+src/lib/api.js                api() used by every client component
+src/lib/demo.js               in-browser demo back end
+src/lib/catalog.js            catalog reads for server components
+src/lib/site.js               site name, URL, nav and Pages menu</code></pre>
+</section>
+
+<section id="languages">
+  <h2>Languages & RTL</h2>
+  <p>Routing is configured in <code>src/i18n/routing.js</code>: Arabic is the default at <code>/</code> and English lives under <code>/en</code>. All UI strings are in <code>messages/ar.json</code> and <code>messages/en.json</code>; components read them with <code>useTranslations("Namespace")</code>.</p>
+  <h3>Make English the default</h3>
+<pre><code>// src/i18n/routing.js
+export const routing = defineRouting({ locales: ["en", "ar"], defaultLocale: "en", localePrefix: "as-needed" });</code></pre>
+  <h3>Add a language</h3>
+  <ol><li>Add the code to <code>locales</code> in <code>routing.js</code> (and to <code>dirOf()</code> if it is RTL).</li><li>Copy <code>messages/en.json</code> to <code>messages/&lt;code&gt;.json</code> and translate it.</li><li>Add a block for it in <code>src/data/demo/catalog.json</code> (same shape as <code>en</code>).</li></ol>
+  <p>Layout uses logical utilities (<code>ms-</code>, <code>pe-</code>, <code>start-</code>, <code>text-start</code>), so it flips automatically. Use the <code>rtl:</code> / <code>ltr:</code> variants for the rare exceptions.</p>
+</section>
+
+<section id="theming">
+  <h2>Colors, fonts & logo</h2>
+  <p>All colors are CSS variables at the top of <code>src/app/globals.css</code>. The brand gradient uses two RGB triplets:</p>
+<pre><code>:root {
+  --brand: 37 99 235;     /* #2563eb */
+  --brand-2: 34 211 238;  /* #22d3ee */
+}
+[data-theme="dark"] { --bg: #060a14; --surface: #0b1220; … }</code></pre>
+  <p>Accent tones used by cards and badges (brand, cyan, emerald, violet, amber, rose, sky) live in <code>src/components/ui/tones.js</code>.</p>
+  <h3>Fonts</h3>
+  <p>Cairo (Arabic + Latin) and JetBrains Mono are self-hosted in <code>public/fonts</code> and declared with <code>@font-face</code> in <code>globals.css</code>. To change them, drop new <code>.woff2</code> files there and update <code>--font-sans</code> / <code>--font-mono</code>.</p>
+  <h3>Logo</h3>
+  <p>The header logo is an inline SVG in <code>src/components/ui/Logo.jsx</code>; the favicon is <code>public/icon.svg</code> and <code>public/logo.png</code> (used in JSON-LD). The loading screen is <code>src/components/ui/Preloader.jsx</code>.</p>
+  <h3>Dark mode</h3>
+  <p>The theme is stored in <code>localStorage</code> and applied before paint by the inline script in <code>layout.jsx</code>. Sections can force a theme with <code>data-theme="dark"</code>.</p>
+</section>
+
+<section id="content">
+  <h2>Content & data</h2>
+  <table>
+    <tr><th>What</th><th>Where</th></tr>
+    <tr><td>Courses, curriculum, prices, instructors, blog posts, reviews</td><td><code>src/data/demo/catalog.json</code> (<code>ar</code> and <code>en</code> blocks + <code>reviews</code>)</td></tr>
+    <tr><td>Landing page: tracks, features, steps, stats, testimonials, FAQ</td><td><code>src/data/home.js</code> + English overrides in <code>home.en.js</code></td></tr>
+    <tr><td>Testimonials page</td><td><code>src/data/testimonials.js</code></td></tr>
+    <tr><td>Pricing plans, FAQ page, Teach page, Coming soon, Maintenance</td><td><code>messages/*.json</code> → <code>Pricing</code>, <code>Faq</code>, <code>Teach</code>, <code>Soon</code>, <code>Maintenance</code></td></tr>
+    <tr><td>Legal pages</td><td><code>messages/*.json</code> → <code>LegalDocs</code></td></tr>
+    <tr><td>Demo account, coupons, payment methods, transfer accounts, lesson video</td><td><code>src/data/demo/settings.js</code></td></tr>
+    <tr><td>Site name, URL, social links</td><td><code>src/lib/site.js</code></td></tr>
+  </table>
+  <p>A course entry looks like this (trimmed):</p>
+<pre><code>{
+  "slug": "react-pro", "title": "React from Basics to Pro", "summary": "…",
+  "level": "Intermediate", "levelKey": "intermediate", "track": "web",
+  "tone": "cyan", "glyph": "⚛", "file": "App.jsx",
+  "price": 1800, "salePrice": 1400, "rating": 4.9, "reviews": 154, "students": 331,
+  "lessons": 20, "hours": 14,
+  "instructor": { "slug": "sara-mahmoud", "name": "…", "title": "Frontend Lead" },
+  "learn": ["…"], "requirements": ["…"],
+  "sections": [{ "id": 1, "title": "…", "lessons": [{ "id": 1, "title": "…", "minutes": 12, "durationSeconds": 720, "free": true }] }]
+}</code></pre>
+</section>
+
+<section id="pages">
+  <h2>Pages</h2>
+  <table>
+    <tr><th>Route</th><th>Page</th></tr>
+    <tr><td><code>/</code></td><td>Home</td></tr>
+    <tr><td><code>/courses</code>, <code>/courses/[slug]</code></td><td>Catalog with filters, course details</td></tr>
+    <tr><td><code>/tracks/[slug]</code></td><td>Learning track</td></tr>
+    <tr><td><code>/instructors</code>, <code>/instructors/[slug]</code></td><td>Instructors, instructor profile</td></tr>
+    <tr><td><code>/blog</code>, <code>/blog/[slug]</code></td><td>Blog, article</td></tr>
+    <tr><td><code>/about</code>, <code>/pricing</code>, <code>/testimonials</code>, <code>/teach</code></td><td>Company pages</td></tr>
+    <tr><td><code>/contact</code>, <code>/faq</code>, <code>/certificates</code>, <code>/certificates/[code]</code></td><td>Support and verification</td></tr>
+    <tr><td><code>/refund-policy</code>, <code>/privacy</code>, <code>/terms</code></td><td>Legal</td></tr>
+    <tr><td><code>/auth/login</code>, <code>/auth/register</code>, <code>/auth/forgot-password</code>, <code>/auth/reset-password</code>, <code>/auth/verified</code></td><td>Authentication</td></tr>
+    <tr><td><code>/dashboard</code>, <code>/dashboard/certificates</code>, <code>/dashboard/orders</code>, <code>/dashboard/settings</code></td><td>Student area</td></tr>
+    <tr><td><code>/checkout/[slug]</code>, <code>/checkout/result</code></td><td>Checkout, payment result</td></tr>
+    <tr><td><code>/learn/[slug]</code></td><td>Lesson player</td></tr>
+    <tr><td><code>/elements</code></td><td>UI kit</td></tr>
+    <tr><td><code>/coming-soon</code>, <code>/maintenance</code>, any unknown URL</td><td>Utility pages and 404</td></tr>
+  </table>
+</section>
+
+<section id="nav">
+  <h2>Navigation</h2>
+  <p>The top links and the <b>Pages</b> mega menu are defined in <code>src/lib/site.js</code> (<code>nav</code> and <code>pagesMenu</code>); their labels are under <code>Nav</code> in the messages files. The promo card in the menu reads <code>Nav.promo*</code>. Remove a page by deleting its folder in <code>src/app/[locale]</code> and its entries in <code>pagesMenu</code> and <code>src/app/sitemap.js</code>.</p>
+</section>
+
+<section id="demo">
+  <h2>Demo back end</h2>
+  <p>Client components never call <code>fetch</code> directly; they call <code>api(path, { method, body })</code> from <code>src/lib/api.js</code>. In this template <code>api()</code> forwards every call to <code>src/lib/demo.js</code>, which answers from the catalog and keeps users, enrollments, progress, orders, reviews and certificates in <code>localStorage</code>. Errors use the same shape a Laravel/Express API would return:</p>
+<pre><code>// 422
+{ "message": "This code does not exist.", "errors": { "coupon": ["This code does not exist."] } }</code></pre>
+  <p>Call <code>resetDemo()</code> from <code>src/lib/demo.js</code> to restore the initial state.</p>
+</section>
+
+<section id="checkout">
+  <h2>Checkout & payments</h2>
+  <ol>
+    <li><code>/checkout/[slug]</code> asks for a quote (<code>POST /checkout/quote</code>), applies coupons, and lists the methods in <code>settings.methods</code>.</li>
+    <li><code>POST /checkout</code> creates the order. Card/wallet/Fawry orders are marked paid in the demo; in production redirect to your gateway with <code>checkoutUrl</code>.</li>
+    <li><code>/checkout/result?order=…</code> polls <code>GET /orders/{id}</code>. Manual transfers show the accounts from <code>settings.transfer</code> and a receipt upload; the demo approves it after a few seconds.</li>
+  </ol>
+  <p class="note warn">Never mark orders paid from the browser in production: only your server, after verifying the gateway webhook, should do that.</p>
+</section>
+
+<section id="player">
+  <h2>Lesson player</h2>
+  <p><code>src/components/learn/Player.jsx</code> plays <code>settings.video</code> (a short MP4 in <code>public/media</code>) for every lesson, resumes where the student stopped, reports progress every 15 seconds (<code>POST /learn/heartbeat</code>) and marks a lesson complete at 90%. A watermark with the student's email moves around the video. To use Bunny Stream, Vimeo, Mux or YouTube, replace the <code>&lt;video&gt;</code> element with their embed and call the same <code>report()</code> on their time events.</p>
+</section>
+
+<section id="assistant">
+  <h2>AI assistant</h2>
+  <p>The chat widget (<code>src/components/assistant/Assistant.jsx</code>) streams answers through <code>streamChat()</code> in <code>src/lib/ai.js</code>. The demo answers from the catalog with keyword rules (<code>src/lib/assistantDemo.js</code>). To use a real model, POST the message to your endpoint and call <code>onDelta(text)</code> for every streamed chunk — keep API keys on the server.</p>
+</section>
+
+<section id="seo">
+  <h2>SEO</h2>
+  <ul>
+    <li>Set <code>NEXT_PUBLIC_SITE_URL</code> to your domain; canonical URLs, hreflang, the sitemap and JSON-LD use it.</li>
+    <li>Page titles and descriptions come from the <code>title</code> / <code>description</code> keys of each namespace in the messages files.</li>
+    <li>Open Graph images are generated by <code>src/app/[locale]/opengraph-image.jsx</code>.</li>
+    <li>Private pages (dashboard, checkout, learn, certificates) are <code>noindex</code>.</li>
+  </ul>
+</section>
+
+<section id="api">
+  <h2>Connect your API</h2>
+  <p>Point <code>api()</code> at your server (keep the same signature) and make the functions in <code>src/lib/catalog.js</code> fetch your catalog. These are the calls the UI makes:</p>
+<pre><code>// src/lib/api.js
+export async function api(path, { method = "GET", body } = {}) {
+  const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api${path}`, {
+    method, credentials: "include",
+    headers: { Accept: "application/json", ...(body && { "Content-Type": "application/json" }) },
+    body: body && JSON.stringify(body),
+  });
+  const data = res.status === 204 ? null : await res.json().catch(() => null);
+  if (!res.ok) throw new ApiError(res.status, data);
+  return data;
+}</code></pre>
+  <table>
+    <tr><th>Call</th><th>Body</th><th>Returns</th></tr>
+    <tr><td>GET /auth/session</td><td>—</td><td><code>{ data: user | null }</code></td></tr>
+    <tr><td>GET /auth/me</td><td>—</td><td><code>{ data: user }</code> or 401</td></tr>
+    <tr><td>POST /auth/login</td><td>email, password, remember</td><td><code>{ data: user }</code> or 422 on <code>email</code></td></tr>
+    <tr><td>POST /auth/register</td><td>name, email, password, password_confirmation, agree</td><td><code>{ data: user }</code></td></tr>
+    <tr><td>POST /auth/logout</td><td>—</td><td>204</td></tr>
+    <tr><td>POST /auth/forgot-password · reset-password</td><td>email · token, email, password, password_confirmation</td><td><code>{ message }</code></td></tr>
+    <tr><td>GET /me/dashboard</td><td>—</td><td><code>{ data: { user, stats, week[7], courses[] } }</code></td></tr>
+    <tr><td>GET /me/orders · /me/certificates</td><td>—</td><td><code>{ data: [...] }</code></td></tr>
+    <tr><td>POST /me/certificates/{slug}</td><td>—</td><td><code>{ data: certificate }</code></td></tr>
+    <tr><td>POST /me/reviews</td><td>course, rating, body</td><td><code>{ data }</code></td></tr>
+    <tr><td>PATCH /me · PUT /me/password</td><td>name · current_password, password, password_confirmation</td><td><code>{ data: user }</code> · <code>{ message }</code></td></tr>
+    <tr><td>POST /checkout/quote</td><td>course, coupon?</td><td><code>{ data: { subtotal, discount, total, currency, coupon, enrolled, inReview, methods[] } }</code></td></tr>
+    <tr><td>POST /checkout</td><td>course, coupon?, method</td><td><code>{ data: { order, checkoutUrl } }</code></td></tr>
+    <tr><td>GET /orders/{id}</td><td>—</td><td><code>{ data: order, transfer }</code></td></tr>
+    <tr><td>POST /orders/{id}/proof</td><td>multipart: method, name, account, proof</td><td><code>{ data: order }</code></td></tr>
+    <tr><td>GET /learn/{slug}</td><td>—</td><td><code>{ data: { course, enrolled, progress, resumeLessonId, heartbeat, sections[] } }</code></td></tr>
+    <tr><td>POST /learn/heartbeat</td><td>lesson, seconds, duration</td><td><code>{ data: { seconds, completed } }</code></td></tr>
+    <tr><td>POST /learn/lessons/{id}/complete</td><td>—</td><td><code>{ data: { seconds, completed } }</code></td></tr>
+    <tr><td>POST /contact</td><td>topic, name, email, phone?, message</td><td><code>{ message, ref }</code></td></tr>
+    <tr><td>POST /ai/leads · GET /ai/conversations/{id}</td><td>name, phone · —</td><td><code>{ data: { token } }</code> · <code>{ data: messages[] }</code></td></tr>
+  </table>
+  <p>The order shape: <code>{ id, ref, status: "pending"|"review"|"paid"|"failed"|"expired"|"refunded", subtotal, discount, total, currency, coupon, manual, payer, expiresAt, createdAt, course: { slug, title, tone, glyph } }</code>.</p>
+</section>
+
+<section id="deploy">
+  <h2>Deployment</h2>
+  <h3>Vercel</h3>
+  <p>Import the repository in Vercel; the defaults work. Add <code>NEXT_PUBLIC_SITE_URL</code> in the project settings.</p>
+  <h3>Any Node host / Docker</h3>
+<pre><code>npm ci && npm run build
+NEXT_PUBLIC_SITE_URL=https://example.com npm run start   # port 3000</code></pre>
+  <p>Security headers and the Content-Security-Policy live in <code>next.config.mjs</code>. <code>frame-ancestors *</code> lets template marketplaces preview the demo in an iframe — set it to <code>'none'</code> or your own origin in production.</p>
+</section>
+
+<section id="credits">
+  <h2>Credits</h2>
+  <ul>
+    <li>Cairo and JetBrains Mono — SIL Open Font License 1.1</li>
+    <li>Lucide icons — ISC License</li>
+    <li>Next.js, React, next-intl, Tailwind CSS — MIT License</li>
+    <li>All people, reviews, courses and companies in the demo are fictional.</li>
+  </ul>
+</section>
+
+<section id="changelog">
+  <h2>Changelog & support</h2>
+  <p><b>1.0.0 — November 3, 2026</b>: initial release. See <code>CHANGELOG.md</code> for details.</p>
+  <p>Questions or bugs? Contact us through <a href="https://orvabrand.com/support">orvabrand.com/support</a> with your license key. Updates are included for 12 months (Regular) or 24 months (Extended).</p>
+</section>
+
+</main>
+</div>
+</body>
+</html>
