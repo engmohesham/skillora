@@ -1,0 +1,9 @@
+{
+  "word": ["SKILL", "ORA"],
+  "title": ["Online Academy &", "Course Platform"],
+  "stack": ["Next.js 16 · React 19 · Tailwind CSS 4", "Arabic RTL + English · Light & Dark"],
+  "chips": ["30+ pages", "Checkout & player", "Student dashboard", "AI assistant"],
+  "shots": ["02-home-en.png", "08-dashboard.png", "09-learn.png"],
+  "accent": "#2563eb", "accent2": "#22d3ee", "dark": "#0b1220",
+  "icon": "<svg viewBox='0 0 24 24' fill='#fff'><path d='M12 3 1 9l11 6 9-4.9V17h2V9z'/><path d='M5 13.2V17c0 2 3.1 4 7 4s7-2 7-4v-3.8l-7 3.8z' opacity='.85'/></svg>"
+}
