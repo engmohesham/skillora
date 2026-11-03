@@ -4,7 +4,7 @@ Skillora is a bilingual (Arabic RTL + English) template for online academies and
 
 Everything works out of the box with no back end: a small in-browser demo API answers every request with realistic data, so you can deploy the template as-is and connect your own API later without touching the pages.
 
-Live demo: https://themes-skillora.vercel.app
+Live demo: https://themes-skillora.vercel.app (deployed automatically from `main`)
 
 ---
 
